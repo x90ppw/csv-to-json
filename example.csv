@@ -1,0 +1,4 @@
+name,age,score,active
+Alice,30,9.5,true
+Bob,25,8.0,false
+Carol,28,,true
